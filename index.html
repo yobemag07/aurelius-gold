@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelius Gold | Premium Wealth Management & Gold Investment</title>
+    <meta name="description" content="Secure your wealth with timeless gold investments. Aurelius offers premium physical gold, secure vault storage, and portfolio diversification for high-net-worth individuals.">
+    <meta name="keywords" content="gold investment, wealth management, physical gold, secure storage, inflation protection, luxury investments, gold portfolio">
+    <link rel="canonical" href="https://www.aureliusgold.com/" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.aureliusgold.com/">
+    <meta property="og:title" content="Aurelius Gold | Premium Wealth Management">
+    <meta property="og:description" content="Secure your wealth with timeless gold investments. Premium physical gold and portfolio diversification.">
+    <meta property="og:image" content="https://www.aureliusgold.com/assets/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.aureliusgold.com/">
+    <meta property="twitter:title" content="Aurelius Gold | Premium Wealth Management">
+    <meta property="twitter:description" content="Secure your wealth with timeless gold investments. Premium physical gold and portfolio diversification.">
+    <meta property="twitter:image" content="https://www.aureliusgold.com/assets/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪙</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "InvestmentOrDeposit",
+      "name": "Aurelius Gold Wealth Management",
+      "url": "https://www.aureliusgold.com",
+      "logo": "https://www.aureliusgold.com/assets/logo.png",
+      "description": "Premium wealth management specializing in physical and digital gold assets.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1 Financial Plaza, Suite 4500",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10005",
+        "addressCountry": "US"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <i class="fa-solid fa-coins gold-text loader-icon"></i>
+            <h2 class="playfair">Aurelius</h2>
+            <div class="progress-bar"><div class="progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-follower"></div>
+
+    <!-- Navigation -->
+    <header id="header" class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-gem gold-text"></i>
+                <span class="playfair">Aurelius</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#products">Investments</a>
+                <a href="#performance">Performance</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-outline">Book Consultation</a>
+                <a href="#products" class="btn btn-primary">Start Investing</a>
+                <button class="mobile-menu-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg-elements">
+                <div class="glow-orb top-right"></div>
+                <div class="glow-orb bottom-left"></div>
+                <div class="particles" id="particles"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="hero-text reveal fade-up">
+                    <div class="badge glass-badge"><i class="fa-solid fa-shield-halved"></i> Institutional Grade Security</div>
+                    <h1 class="playfair">Secure Your Wealth with <span class="gold-text">Timeless</span> Gold Investments</h1>
+                    <p class="subtitle">Experience unparalleled wealth preservation, superior inflation protection, and ultimate portfolio diversification. Trusted by high-net-worth individuals globally.</p>
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn btn-primary btn-large ripple">Start Investing <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-outline btn-large ripple">Book Private Consultation</a>
+                    </div>
+                </div>
+                
+                <div class="hero-graphics reveal fade-left">
+                    <div class="glass-card market-card">
+                        <div class="market-header">
+                            <h3>Live Gold Market</h3>
+                            <span class="live-indicator"><span class="dot"></span>Live</span>
+                        </div>
+                        <div class="price-display">
+                            <h2 id="live-gold-price" class="playfair">$2,345.80</h2>
+                            <span id="live-gold-change" class="change positive"><i class="fa-solid fa-caret-up"></i> +$12.40 (0.54%)</span>
+                        </div>
+                        <p class="unit">per Troy Ounce (USD)</p>
+                        <div class="mini-chart">
+                            <canvas id="heroMiniChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#trust" class="scroll-indicator">
+                <span class="mouse"><span class="wheel"></span></span>
+                <span class="text">Scroll to explore</span>
+            </a>
+        </section>
+
+        <!-- Trust Section -->
+        <section id="trust" class="trust section-padding">
+            <div class="container">
+                <div class="trust-grid">
+                    <div class="trust-item reveal fade-up">
+                        <h2 class="playfair gold-text"><span class="counter" data-target="25">0</span>+</h2>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="trust-item reveal fade-up" style="transition-delay: 0.1s;">
+                        <h2 class="playfair gold-text">$<span class="counter" data-target="12">0</span>B+</h2>
+                        <p>Assets Under Management</p>
+                    </div>
+                    <div class="trust-item reveal fade-up" style="transition-delay: 0.2s;">
+                        <h2 class="playfair gold-text"><span class="counter" data-target="250">0</span>K+</h2>
+                        <p>Global Investors</p>
+                    </div>
+                    <div class="trust-item reveal fade-up" style="transition-delay: 0.3s;">
+                        <h2 class="playfair gold-text"><span class="counter" data-target="99.9">0</span>%</h2>
+                        <p>Client Satisfaction</p>
+                    </div>
+                </div>
+                <div class="trust-badges reveal fade-up" style="transition-delay: 0.4s;">
+                    <span><i class="fa-solid fa-vault"></i> Fully Insured Vaults</span>
+                    <span><i class="fa-solid fa-globe"></i> Global Compliance</span>
+                    <span><i class="fa-solid fa-scale-balanced"></i> Independent Audits</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Invest in Gold -->
+        <section id="benefits" class="benefits section-padding">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="playfair">Why Invest in <span class="gold-text">Gold</span></h2>
+                    <p>The cornerstone of a resilient and sophisticated financial portfolio.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card glass-card reveal fade-up">
+                        <i class="fa-solid fa-arrow-trend-up gold-text icon-large"></i>
+                        <h3>Inflation Protection</h3>
+                        <p>Historically proven to maintain purchasing power during periods of severe currency devaluation and high inflation.</p>
+                    </div>
+                    <div class="feature-card glass-card reveal fade-up" style="transition-delay: 0.1s;">
+                        <i class="fa-solid fa-anchor gold-text icon-large"></i>
+                        <h3>Safe Haven Asset</h3>
+                        <p>Offers unparalleled stability and peace of mind during geopolitical uncertainties and global market crises.</p>
+                    </div>
+                    <div class="feature-card glass-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <i class="fa-solid fa-chart-line gold-text icon-large"></i>
+                        <h3>Long-Term Appreciation</h3>
+                        <p>Consistent historical growth trajectory, outperforming fiat currencies and many traditional asset classes over decades.</p>
+                    </div>
+                    <div class="feature-card glass-card reveal fade-up" style="transition-delay: 0.3s;">
+                        <i class="fa-solid fa-chart-pie gold-text icon-large"></i>
+                        <h3>Portfolio Diversification</h3>
+                        <p>Negative correlation with equities and bonds, significantly reducing overall portfolio volatility and risk.</p>
+                    </div>
+                    <div class="feature-card glass-card reveal fade-up" style="transition-delay: 0.4s;">
+                        <i class="fa-solid fa-earth-americas gold-text icon-large"></i>
+                        <h3>Global Liquidity</h3>
+                        <p>Universally recognized value ensures instantaneous liquidity in markets across the world, 24/7.</p>
+                    </div>
+                    <div class="feature-card glass-card reveal fade-up" style="transition-delay: 0.5s;">
+                        <i class="fa-solid fa-hands-holding-circle gold-text icon-large"></i>
+                        <h3>Wealth Preservation</h3>
+                        <p>A tangible, borderless asset that successfully passes generational wealth without counterparty risk.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Investment Products -->
+        <section id="products" class="products section-padding bg-darker">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="playfair">Premium <span class="gold-text">Investment</span> Solutions</h2>
+                    <p>Tailored financial instruments for discerning investors.</p>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card glass-card reveal fade-up">
+                        <div class="icon-wrap"><i class="fa-solid fa-cubes"></i></div>
+                        <h3 class="playfair">Physical Gold Bars</h3>
+                        <p>LBMA-certified investment grade bullion securely stored in Swiss vaults.</p>
+                        <ul class="product-features">
+                            <li><i class="fa-solid fa-check gold-text"></i> Min: $10,000</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> 99.99% Purity</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Fully Allocated</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline full-width">Inquire Now</a>
+                    </div>
+
+                    <div class="product-card glass-card highlight reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="popular-ribbon">Most Popular</div>
+                        <div class="icon-wrap"><i class="fa-solid fa-coins"></i></div>
+                        <h3 class="playfair">Digital Gold Account</h3>
+                        <p>Fractional ownership of physical gold with instant global liquidity.</p>
+                        <ul class="product-features">
+                            <li><i class="fa-solid fa-check gold-text"></i> Min: $1,000</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Zero Storage Fees</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> 24/7 Trading Access</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary full-width">Open Account</a>
+                    </div>
+
+                    <div class="product-card glass-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="icon-wrap"><i class="fa-solid fa-building-columns"></i></div>
+                        <h3 class="playfair">Institutional Portfolio</h3>
+                        <p>Bespoke wealth management for high-net-worth clients and family offices.</p>
+                        <ul class="product-features">
+                            <li><i class="fa-solid fa-check gold-text"></i> Min: $250,000</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Dedicated Advisor</li>
+                            <li><i class="fa-solid fa-check gold-text"></i> Custom Storage Config</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline full-width">Book Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Market Dashboard & Performance -->
+        <section id="performance" class="performance section-padding">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="playfair">Market <span class="gold-text">Intelligence</span></h2>
+                    <p>Track historical performance and real-time metrics.</p>
+                </div>
+                
+                <div class="dashboard-grid reveal fade-up">
+                    <div class="stat-card glass-card">
+                        <span class="label">24H Change</span>
+                        <h4 class="positive">+0.85%</h4>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="label">Weekly Change</span>
+                        <h4 class="positive">+2.14%</h4>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="label">Year High</span>
+                        <h4>$2,450.00</h4>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <span class="label">Year Low</span>
+                        <h4>$1,810.50</h4>
+                    </div>
+                </div>
+
+                <div class="chart-container glass-card reveal fade-up">
+                    <div class="chart-header">
+                        <h3 class="playfair">Gold vs S&P 500 (10 Year)</h3>
+                        <div class="chart-legend">
+                            <span class="legend-item"><span class="color-box gold"></span> Gold (XAU)</span>
+                            <span class="legend-item"><span class="color-box gray"></span> S&P 500</span>
+                        </div>
+                    </div>
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="timeline-section section-padding bg-darker">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="playfair">The Investment <span class="gold-text">Process</span></h2>
+                    <p>A seamless journey to securing your financial future.</p>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item reveal fade-left">
+                        <div class="timeline-dot">1</div>
+                        <div class="timeline-content glass-card">
+                            <h4>Private Consultation</h4>
+                            <p>Meet with our senior wealth advisors to discuss your financial goals.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal fade-right">
+                        <div class="timeline-dot">2</div>
+                        <div class="timeline-content glass-card">
+                            <h4>Portfolio Analysis</h4>
+                            <p>We analyze your current holdings to determine the optimal gold allocation.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal fade-left">
+                        <div class="timeline-dot">3</div>
+                        <div class="timeline-content glass-card">
+                            <h4>Asset Acquisition</h4>
+                            <p>We execute your purchase using institutional pricing and deep liquidity pools.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal fade-right">
+                        <div class="timeline-dot">4</div>
+                        <div class="timeline-content glass-card">
+                            <h4>Secure Storage</h4>
+                            <p>Your assets are transferred to Brink's or Malca-Amit fully insured vaults.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Security Section -->
+        <section class="security section-padding">
+            <div class="container security-container">
+                <div class="security-text reveal fade-right">
+                    <h2 class="playfair">Uncompromising <span class="gold-text">Security</span></h2>
+                    <p>Your peace of mind is our highest priority. We employ multi-layered security protocols to ensure your wealth is protected at all times.</p>
+                    <ul class="security-list">
+                        <li><i class="fa-solid fa-shield-virus gold-text"></i> Bank-Level 256-bit Encryption</li>
+                        <li><i class="fa-solid fa-building-shield gold-text"></i> International Class-3 Vaults</li>
+                        <li><i class="fa-solid fa-file-contract gold-text"></i> Fully Insured by Lloyd's of London</li>
+                        <li><i class="fa-solid fa-user-check gold-text"></i> Biometric Access Controls</li>
+                    </ul>
+                </div>
+                <div class="security-image reveal fade-left">
+                    <div class="shield-illustration">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <div class="pulse-ring"></div>
+                        <div class="pulse-ring delay-1"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team section-padding bg-darker">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="playfair">Executive <span class="gold-text">Leadership</span></h2>
+                    <p>Guided by decades of tier-one financial expertise.</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-card glass-card reveal fade-up">
+                        <div class="avatar"><i class="fa-solid fa-user-tie"></i></div>
+                        <h4 class="playfair">Alexander Sterling</h4>
+                        <span class="gold-text">Chief Executive Officer</span>
+                        <p>Ex-Goldman Sachs Managing Director with 25 years in commodities.</p>
+                    </div>
+                    <div class="team-card glass-card reveal fade-up" style="transition-delay: 0.1s;">
+                        <div class="avatar"><i class="fa-solid fa-user-chart"></i></div>
+                        <h4 class="playfair">Victoria Vance</h4>
+                        <span class="gold-text">Investment Director</span>
+                        <p>Former head of wealth management at UBS Private Banking.</p>
+                    </div>
+                    <div class="team-card glass-card reveal fade-up" style="transition-delay: 0.2s;">
+                        <div class="avatar"><i class="fa-solid fa-user-shield"></i></div>
+                        <h4 class="playfair">Marcus Chen</h4>
+                        <span class="gold-text">Chief Risk Officer</span>
+                        <p>Specialist in geopolitical risk and macroeconomic hedging strategies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="testimonials section-padding">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="playfair">Client <span class="gold-text">Success</span></h2>
+                    <p>Hear from investors who trust Aurelius with their legacy.</p>
+                </div>
+                
+                <div class="testimonial-carousel reveal fade-up">
+                    <div class="carousel-track" id="testimonialTrack">
+                        <div class="testimonial-card glass-card">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="quote">"Aurelius provided the institutional-grade execution and secure Swiss storage I required for my family office. Their digital dashboard is unparalleled."</p>
+                            <div class="client-info">
+                                <h5>James R.</h5>
+                                <span>United Kingdom • $2.5M Investment</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-card glass-card">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="quote">"During the recent market volatility, my gold allocation managed by Aurelius was the anchor of my portfolio. Their advisory team is exceptional."</p>
+                            <div class="client-info">
+                                <h5>Eleanor W.</h5>
+                                <span>United States • $500K Investment</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-card glass-card">
+                            <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            <p class="quote">"The transition from standard equities to a diversified gold strategy was seamless. The transparent pricing and dedicated support are truly world-class."</p>
+                            <div class="client-info">
+                                <h5>Chen L.</h5>
+                                <span>Singapore • $1.2M Investment</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-controls">
+                        <button id="prevBtn" class="carousel-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button id="nextBtn" class="carousel-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="faq section-padding bg-darker">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="playfair">Frequently Asked <span class="gold-text">Questions</span></h2>
+                </div>
+                <div class="accordion reveal fade-up">
+                    <div class="accordion-item glass-card">
+                        <button class="accordion-header">
+                            <span>How do I begin investing with Aurelius?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Simply book a consultation through our website. An assigned wealth advisor will guide you through account creation, AML/KYC compliance, and your initial funding process.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-card">
+                        <button class="accordion-header">
+                            <span>Where is the physical gold stored?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Your assets are stored in independent, Class-3 vaults located in secure jurisdictions including Zurich, London, Singapore, and New York. All vaults are fully insured and audited bi-annually.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-card">
+                        <button class="accordion-header">
+                            <span>Can I withdraw or liquidate my investment at any time?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Yes. Our digital gold accounts offer instant liquidity during market hours. For physical bar deliveries, we require 48 hours notice for secure logistics arrangements globally.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item glass-card">
+                        <button class="accordion-header">
+                            <span>What is the minimum investment amount?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Digital gold accounts start at $1,000. Physical bullion investments require a minimum of $10,000. Institutional and private banking services begin at $250,000.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Newsletter -->
+        <section id="contact" class="contact section-padding">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-container glass-card reveal fade-right">
+                        <h2 class="playfair">Request a <span class="gold-text">Private Consultation</span></h2>
+                        <p>Speak with our senior wealth advisors.</p>
+                        <form id="contactForm" class="contact-form">
+                            <div class="input-group">
+                                <input type="text" id="name" required placeholder="Full Name">
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" required placeholder="Corporate or Personal Email">
+                            </div>
+                            <div class="input-group">
+                                <input type="tel" id="phone" required placeholder="Phone Number (with Country Code)">
+                            </div>
+                            <div class="input-group">
+                                <select id="investment" required>
+                                    <option value="" disabled selected>Estimated Investment Amount</option>
+                                    <option value="under10k">Under $10,000</option>
+                                    <option value="10k-100k">$10,000 - $100,000</option>
+                                    <option value="100k-1m">$100,000 - $1,000,000</option>
+                                    <option value="over1m">$1,000,000+</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <textarea id="message" rows="4" placeholder="Brief details about your investment goals..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary full-width ripple">Submit Request</button>
+                            <div id="formSuccess" class="form-success">Request received. An advisor will contact you shortly.</div>
+                        </form>
+                    </div>
+
+                    <div class="contact-info reveal fade-left">
+                        <div class="newsletter-box glass-card">
+                            <h3 class="playfair">Market Insights Newsletter</h3>
+                            <p>Receive exclusive weekly reports on gold markets and macroeconomic trends.</p>
+                            <form id="newsletterForm" class="newsletter-form">
+                                <input type="email" placeholder="Your Email Address" required>
+                                <button type="submit" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i></button>
+                            </form>
+                        </div>
+                        
+                        <div class="map-placeholder glass-card">
+                            <div class="map-overlay">
+                                <i class="fa-solid fa-location-dot gold-text icon-large"></i>
+                                <h4>Global Headquarters</h4>
+                                <p>1 Financial Plaza, New York, NY</p>
+                                <p>Offices in London, Zurich & Singapore</p>
+                            </div>
+                            <!-- A real embed would go here. Styled as an elegant placeholder for performance/aesthetics -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <i class="fa-solid fa-gem gold-text"></i>
+                        <span class="playfair">Aurelius</span>
+                    </a>
+                    <p class="company-desc">Institutional-grade wealth management and physical gold investment for discerning clients globally.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Executive Team</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press & Media</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Products</h4>
+                    <a href="#">Physical Gold</a>
+                    <a href="#">Digital Accounts</a>
+                    <a href="#">Gold IRA</a>
+                    <a href="#">Institutional</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal & Security</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">AML/KYC Policy</a>
+                    <a href="#">Vault Insurance</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aurelius Wealth Management. All rights reserved.</p>
+                <p class="disclaimer">Investment in gold and commodities involves risk. Past performance does not guarantee future results.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent -->
+    <div id="cookieConsent" class="cookie-consent glass-card">
+        <p>We use cookies to enhance your premium browsing experience and analyze site traffic. <a href="#" class="gold-text">Learn more</a>.</p>
+        <button id="acceptCookies" class="btn btn-primary btn-small">Accept</button>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top glass-card">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
